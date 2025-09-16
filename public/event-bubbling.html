@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #chairman {
+            background-color: rgb(127, 192, 214);
+            padding: 20px;
+            text-align: center;
+            width: 300px;
+        }
+        #principal {
+            background-color: lightgreen;
+            padding: 20px;
+            margin: 10px;
+        }
+        #hod {
+            background-color: lightcoral;
+            padding: 20px;
+            margin: 10px;
+        }
+        #professor {
+            background-color: lightgoldenrodyellow;
+            padding: 20px;
+            margin: 10px;
+        }
+        #student {
+            background-color: lightgray;
+            padding: 20px;
+            margin: 10px;
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chairman = document.getElementById('chairman');
+            const principal = document.getElementById('principal');
+            const hod = document.getElementById('hod');
+            const professor = document.getElementById('professor');
+            const student = document.getElementById('student');
+
+            chairman.addEventListener('click', () => {
+                console.log('Chairman clicked!');
+            });
+
+            principal.addEventListener('click', (event) => {
+                console.log('Principal clicked!');
+                event.stopPropagation();    
+            });
+
+            hod.addEventListener('click', () => {
+                console.log('HOD clicked!');
+                event.stopPropagation();
+            });
+
+            professor.addEventListener('click', (event) => {
+                console.log('Professor clicked!');
+                event.stopPropagation();
+            });
+
+            student.addEventListener('click', (event) => {
+                console.log('Student clicked!');
+                event.stopPropagation();
+            });
+        });
+    </script>
+</head>
+<body>
+    <div id="chairman">
+        Chairman
+        <div id="principal">
+            Principal
+            <div id="hod">
+                Hod
+                <div id="professor">
+                    Professor
+                    <div id="student">
+                        Student
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

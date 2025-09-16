@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 10px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+/* 🔹 Form Styling */
+form {
+    display: flex;
+    flex-wrap: wrap; /* allow wrapping on small screens */
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input, 
+form select, 
+form button {
+    flex: 1 1 200px;  /* responsive width */
+    min-width: 150px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    background-color: rgb(223, 132, 223);
+    color: black;
+    border: none;
+    cursor: pointer;
+    flex: 1 1 auto;
+}
+
+form button:hover {
+    background-color: rgb(202, 97, 202);
+}
+
+/* 🔹 Table Styling */
+.expense-table {
+    width: 100%;
+    overflow-x: auto; /* enable horizontal scroll on small devices */
+}
+
+.expense-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.expense-table th, 
+.expense-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.expense-table th {
+    background-color: #f8f8f8;
+}
+
+.total-amount {
+    text-align: right;
+    font-size: 1.1rem;
+}
+
+/* 🔹 Filter Section */
+.filter {
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.filter label {
+    margin-right: 10px;
+}
+
+.filter select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 🔹 Media Queries */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    form {
+        flex-direction: column; /* stack inputs vertically */
+    }
+
+    form input, 
+    form select, 
+    form button {
+        width: 100%;
+    }
+
+    .filter {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    .expense-table th, 
+    .expense-table td {
+        font-size: 0.8rem;
+        padding: 6px;
+    }
+
+    .total-amount {
+        font-size: 1rem;
+    }
+}

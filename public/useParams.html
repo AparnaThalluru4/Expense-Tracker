@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>useParams Concept in Plain JS</title>
+</head>
+<body>
+  <h1>Get Params from URL</h1>
+  <p id="output"></p>
+
+  <script>
+    
+    const queryString = window.location.search;
+
+    const params = new URLSearchParams(queryString);
+
+    const userId = params.get("user");   
+    const userName = params.get("name"); 
+
+    document.getElementById("output").innerText =
+      "User ID: " + userId + " | Name: " + userName;
+  </script>
+</body>
+</html>
